@@ -1,0 +1,12 @@
+<!--###### vX.X.X
+WIP on `dev` not yet released
+- [ ] [WORK] Link | @credit
+- [ ] [WORK] Link | @credit 
+<h2></h2>
+-->
+
+###### v1.1.0
+WIP on `dev` not yet released
+- [X] [ADD] [README typos](https://github.com/pattern-lab/edition-node-grunt/pull/14/commits/2169131a75230a9517d20a476ebbb9b0730f2e20) | @hjylewis
+- [X] [ADD] [Dodge underscore bug by default](https://github.com/pattern-lab/edition-node-grunt/pull/14/commits/2b5ac7679fee39294e916928f4dbec9281bba401) | @bmuenzenmeyer
+- [X] [ADD] [Added postinstall hook to install found starterkit](https://github.com/pattern-lab/edition-node-grunt/pull/14/commits/07bc42755b313e851d22081ab01a9394c1699012) | @bmuenzenmeyer
