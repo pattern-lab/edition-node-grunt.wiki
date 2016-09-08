@@ -1,9 +1,13 @@
 <!--###### vX.X.X
 WIP on `dev` not yet released
-- [ ] [WORK] Link | @credit
-- [ ] [WORK] Link | @credit 
+- [x] [WORK] Link | @credit
 <h2></h2>
 -->
+
+###### v1.1.1
+WIP on `dev` not yet released
+- [x] [ADD] [Fix documented but broken "patternlab:build" task in Grunt](https://github.com/pattern-lab/edition-node-grunt/pull/16) | @greenc 
+<h2></h2>
 
 ###### v1.1.0
 August 16th, 2016
