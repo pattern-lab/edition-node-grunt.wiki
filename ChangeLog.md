@@ -6,9 +6,9 @@ WIP on `dev` not yet released
 
 <!--###### v1.1.2
 WIP on `dev` not yet released
-- [x] [WORK] Link | @credit
-- [x] [ADD] [Fix documented but broken "patternlab:build" task in Grunt](https://github.com/pattern-lab/edition-node-grunt/pull/22) @u982744 
-- [x] [ADD] [Copy CSS and JS sourcemaps if they exist](https://github.com/pattern-lab/edition-node-grunt/pull/20) @tommcc
+- [x] [ADD] [Add clean arg to loadstarterkit in grunt file](https://github.com/pattern-lab/edition-node-grunt/pull/21/) | @jcarpe
+- [x] [ADD] [Fix documented but broken "patternlab:build" task in Grunt](https://github.com/pattern-lab/edition-node-grunt/pull/22) | @u982744 
+- [x] [ADD] [Copy CSS and JS sourcemaps if they exist](https://github.com/pattern-lab/edition-node-grunt/pull/20) | @tommcc
 <h2></h2>
 -->
 
