@@ -8,9 +8,9 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 - [X] [ADD] [Remove pattern states from `patternlab-config.json`](https://github.com/pattern-lab/edition-node-grunt/pull/25) (See [pattern-lab/patternlab-node#619](https://github.com/pattern-lab/patternlab-node/issues/619)) | @benhalverson
 - [x] [ADD] [Add clean arg to loadstarterkit in grunt file](https://github.com/pattern-lab/edition-node-grunt/pull/21/) | @jcarpe
-- [x] [ADD] [Fix documented but broken "patternlab:build" task in Grunt](https://github.com/pattern-lab/edition-node-grunt/pull/22) (see also [here](https://github.com/pattern-lab/edition-node-grunt/pull/16) ) | @u982744 
+- [x] [ADD] [Fix documented but broken "patternlab:build" task in Grunt](https://github.com/pattern-lab/edition-node-grunt/pull/22) | @u982744 
 - [x] [ADD] [Copy CSS and JS sourcemaps if they exist](https://github.com/pattern-lab/edition-node-grunt/pull/20) | @tommcc
-- [x] [ADD] | @greenc 
+- [x] [ADD] [Fix documented but broken "patternlab:build" task in Grunt](https://github.com/pattern-lab/edition-node-grunt/pull/16) | @greenc 
 <h2></h2>
 
 ###### v1.1.0
