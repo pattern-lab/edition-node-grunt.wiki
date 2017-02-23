@@ -4,7 +4,7 @@ WIP on `dev` not yet released
 <h2></h2>
 -->
 
-###### v1.1.1
+###### v1.2.0
 WIP on `dev` not yet released
 - [X] [ADD] [Remove pattern states from `patternlab-config.json`](https://github.com/pattern-lab/edition-node-grunt/pull/25) (See [pattern-lab/patternlab-node#619](https://github.com/pattern-lab/patternlab-node/issues/619)) | @benhalverson
 - [x] [ADD] [Add clean arg to loadstarterkit in grunt file](https://github.com/pattern-lab/edition-node-grunt/pull/21/) | @jcarpe
